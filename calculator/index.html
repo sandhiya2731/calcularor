@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="calculator" id="calculator">
+    <input type="text" id="display" class="display" disabled>
+
+    <!-- Normal calculator buttons -->
+    <div class="buttons">
+      <button class="clear" onclick="clearDisplay()">C</button>
+      <button onclick="backspace()">⌫</button>
+      <button class="operator" onclick="appendOperator('/')">÷</button>
+      <button class="operator" onclick="appendOperator('*')">×</button>
+
+      <button onclick="appendNumber('7')">7</button>
+      <button onclick="appendNumber('8')">8</button>
+      <button onclick="appendNumber('9')">9</button>
+      <button class="operator" onclick="appendOperator('-')">−</button>
+
+      <button onclick="appendNumber('4')">4</button>
+      <button onclick="appendNumber('5')">5</button>
+      <button onclick="appendNumber('6')">6</button>
+      <button class="operator" onclick="appendOperator('+')">+</button>
+
+      <button onclick="appendNumber('1')">1</button>
+      <button onclick="appendNumber('2')">2</button>
+      <button onclick="appendNumber('3')">3</button>
+      <button onclick="appendNumber('.')">.</button>
+
+      <button onclick="appendNumber('0')">0</button>
+      <button class="equal" onclick="calculate()">=</button>
+    </div>
+
+    <!-- Scientific buttons (hidden by default) -->
+    <div class="sci-buttons" id="sciButtons" style="display: none;">
+      <button onclick="scientific('sin')">sin</button>
+      <button onclick="scientific('cos')">cos</button>
+      <button onclick="scientific('tan')">tan</button>
+      <button onclick="scientific('log')">log</button>
+      <button onclick="scientific('ln')">ln</button>
+      <button onclick="scientific('sqrt')">√</button>
+      <button onclick="power(2)">x²</button>
+      <button onclick="power(3)">x³</button>
+      <button onclick="appendNumber('Math.PI')">π</button>
+      <button onclick="appendNumber('Math.E')">e</button>
+      <button onclick="appendOperator('**')">^</button>
+    </div>
+
+    <!-- Control buttons -->
+    <button class="toggle-mode" onclick="toggleMode()">🌙 Dark / ☀️ Light</button>
+    <button class="toggle-sci" onclick="toggleScientific()">🔬 Scientific Mode</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
